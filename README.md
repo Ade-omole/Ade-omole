@@ -21,7 +21,7 @@ I'm open to quantitative research roles, and to collaborating on projects in qua
 
 **PhD research:**\
 [TE_overdispersion](https://github.com/Ade-omole/TE_overdispersion) (distribution of transposable element copy numbers)\
-Long-term TE activity (coexistence of two-type elements, with the stationary distribution of their copy numbers)
+[TEs_long_term](https://github.com/Ade-omole/TEs_long_term) (coexistence of two-type elements, with the stationary distribution of their copy numbers)
 
 **Publications:**\
 [*Genome Biology and Evolution* (2026)](https://academic.oup.com/gbe/advance-article/doi/10.1093/gbe/evag244/8857682) (overdispersion of active transposable elements)\
